@@ -149,7 +149,7 @@ body{padding-bottom:94px}
 .mock-bar{height:28px;display:flex;align-items:center;gap:4px;padding:0 11px;border-bottom:1px solid #d7d6d8;background:#e8e7e9}
 .mock-bar span{width:6px;height:6px;border-radius:50%;background:#a7a4aa}
 .mock-bar b{margin-left:8px;color:#66626c;font:600 10px 'DM Sans',Arial,sans-serif}
-.mock-page{height:calc(100% - 28px);padding:25px 32px;background:linear-gradient(135deg,#fff,#eae3f5)}
+.mock-page{height:calc(100% - 28px);padding:25px 32px;overflow:hidden;background:linear-gradient(135deg,#fff,#eae3f5)}
 .mock-page .mock-nav{display:block;width:80%;height:8px;border-radius:8px;background:#afa3c5;margin-bottom:45px}
 .mock-page strong{display:block;color:#241835;font:800 clamp(24px,3vw,38px)/1.05 'Manrope',Arial,sans-serif;letter-spacing:-.05em}
 .mock-copy{display:block;width:68%;height:7px;border-radius:8px;background:#c8c0d4;margin:16px 0 0;box-shadow:0 11px 0 #d9d3e0}
@@ -157,6 +157,8 @@ body{padding-bottom:94px}
 .mock-tiles{display:block;width:75%;height:56px;border-radius:6px;background:repeating-linear-gradient(90deg,#d8cbe9 0 31%,transparent 31% 35%);margin-top:22px}
 .art-business .mock-page{background:linear-gradient(135deg,#fff,#e9eaf0)}
 .art-store .mock-page{background:linear-gradient(135deg,#fff,#f1e5ef)}
+.art-store .mock-page .mock-nav{margin-bottom:10px}
+.art-store .mock-tiles{height:38px;margin-top:8px}
 .art-app .mock-page{background:#e9eff9}
 .art-app .mock-sidebar{display:block;float:left;width:22%;height:100%;background:#293852;margin:-25px 20px -25px -32px}
 .art-app .mock-chart{display:block;width:65%;height:75px;background:linear-gradient(125deg,#bed1ee 35%,#7a9dcf 36% 42%,#bed1ee 43%);border-radius:6px;margin:10px 0 25px auto}
@@ -195,4 +197,5 @@ body{padding-bottom:94px}
 @media(max-width:1050px){.approach-grid,.process-grid{grid-template-columns:repeat(2,1fr)}.service-slide{grid-template-columns:1fr 1fr}.service-art{padding:28px}.mock-browser{height:290px}.stack-grid{gap:40px}}
 @media(max-width:760px){body{padding-bottom:92px}.site-header{height:68px}.header-tag{display:none}.header-contact{font-size:12px}.dock-nav{bottom:10px;max-width:calc(100% - 20px);gap:2px;padding:5px}.dock-nav a{min-width:61px;min-height:52px;padding:4px}.dock-nav a span{font-size:21px}.dock-nav a small{font-size:9px}.hero{min-height:100svh}.hero-grid{padding-top:90px}.hero-footer{padding-bottom:92px}.approach-grid{margin-top:45px}.service-controls{margin:0 0 16px}.service-slide{display:block}.service-art{min-height:360px;padding:40px}.mock-browser{height:245px;width:min(100%,420px)}.mock-page{padding:22px}.mock-page .mock-nav{margin-bottom:25px}.service-copy{min-height:460px;padding:30px 30px 85px}.service-file{margin-bottom:16px}.stack-grid{grid-template-columns:1fr;gap:30px}.process-grid{gap:12px}}
 @media(max-width:520px){.approach-grid,.process-grid{grid-template-columns:1fr}.approach-grid article,.process-grid article{min-height:0}.process-grid article span{margin-bottom:18px}.dock-nav a{min-width:55px}.dock-nav a small{font-size:8px}.service-art{min-height:285px;padding:22px}.mock-browser{height:195px;border-width:7px;border-bottom-width:12px}.mock-browser:after{bottom:-22px}.mock-bar{height:22px}.mock-page{height:calc(100% - 22px);padding:16px}.mock-page .mock-nav{margin-bottom:20px}.mock-page strong{font-size:20px}.mock-cta{margin-top:18px}.service-copy{min-height:425px}.service-copy .button{width:100%;text-align:center}.service-price strong{font-size:2.3rem}.stack-tags span{font-size:12px}.code-panel pre{padding:19px;font-size:11px}}
+@media(max-width:520px){.art-store .mock-page .mock-nav{margin-bottom:6px}.art-store .mock-tiles{height:26px;margin-top:5px}}
 @media(max-width:760px){.hero:before,.hero:after,.hero-footer{display:none}}
