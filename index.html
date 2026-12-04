@@ -24,8 +24,8 @@
   <nav class="dock-nav" aria-label="Navegação principal">
     <a href="#inicio" aria-label="Início"><span aria-hidden="true">⌂</span><small>Início</small></a>
     <a href="#sobre" aria-label="Sobre"><span aria-hidden="true">◈</span><small>Sobre</small></a>
-    <a href="#projetos" aria-label="Serviços e valores"><span aria-hidden="true">▣</span><small>Serviços</small></a>
     <a href="#trabalhos" aria-label="Trabalhos realizados"><span aria-hidden="true">◇</span><small>Trabalhos</small></a>
+    <a href="#projetos" aria-label="Serviços e valores"><span aria-hidden="true">▣</span><small>Serviços</small></a>
     <a href="#contato" aria-label="Contato"><span aria-hidden="true">✉</span><small>Contato</small></a>
   </nav>
 
@@ -38,10 +38,9 @@
           <p class="hero-role">Formada em Análise e Desenvolvimento de Sistemas</p>
           <p class="hero-description">Estou construindo minha trajetória na área de tecnologia por meio de estudos e projetos práticos. Busco uma oportunidade para aprender, colaborar e desenvolver minhas habilidades.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projetos">Ver projetos</a>
+            <a class="button button-primary" href="#trabalhos">Ver projetos</a>
             <a class="button button-outline" href="#contato">Entrar em contato</a>
           </div>
-          <div class="resume-wrap"><a class="resume-link" href="https://lauren-campos-portfolio.vercel.app/assets/Lauren_Campos.pdf" target="_blank" rel="noopener noreferrer">Abrir currículo (PDF)</a><span class="resume-note">PDF anterior à conclusão do curso</span></div>
         </div>
       </div>
       <div class="container hero-footer"><span>Projetos, estudos e ideias em construção.</span><a href="#sobre">Conheça meu trabalho</a></div>
@@ -63,6 +62,58 @@
         <article><h3>Organização</h3><p>Divido o trabalho em etapas que possam ser acompanhadas e revisadas.</p></article>
         <article><h3>Prática</h3><p>Aprendo construindo, testando e corrigindo o que não funciona.</p></article>
         <article><h3>Transparência</h3><p>Converso sobre limites, dúvidas e uso de IA durante o desenvolvimento.</p></article>
+      </div>
+    </section>
+
+    <section class="section projects" id="trabalhos" aria-labelledby="trabalhos-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">TRABALHOS REAIS</p><h2 id="trabalhos-title">O que já construí<span class="accent">.</span></h2></div>
+          <p>Trabalhos que mostram meu processo de aprendizagem e minha participação em necessidades reais.</p>
+        </div>
+
+        <article class="project-card" aria-labelledby="compra-title">
+          <div class="project-visual visual-compra">
+            <div class="visual-caption"><span>COMPRA FÁCIL</span><span>COMÉRCIO LOCAL</span></div>
+            <img src="assets/compra-facil.webp" alt="Captura da página de links do Compra Fácil Sarapuí, com opções para acessar o aplicativo e fazer pedidos" width="780" height="1140">
+          </div>
+          <div class="project-content">
+            <p class="project-type">Aplicativo e presença web</p>
+            <h3 id="compra-title">Compra Fácil<br>Sarapuí</h3>
+            <p class="project-summary">Uma proposta para aproximar consumidores e comércios locais em uma experiência de compra mais simples.</p>
+            <div class="project-facts">
+              <div><h4>Necessidade</h4><p>Reunir estabelecimentos e facilitar a comunicação de pedidos entre clientes e comércio local.</p></div>
+              <div><h4>O que foi verificado</h4><p>Lista de lojas, busca, catálogo de produtos, carrinho com itens de mais de uma loja e envio de pedidos pelo WhatsApp. A página pública também oferece acesso ao aplicativo.</p></div>
+              <div><h4>Tecnologias no código</h4><p>Flutter e Dart, com integração ao Supabase.</p></div>
+              <div><h4>Participação e aprendizado</h4><p>Participei da interface e da experiência de navegação. O README registra o desenvolvimento ao lado de Gustavo Cuba. Usei o apoio do Codex durante meu aprendizado.</p></div>
+            </div>
+            <div class="project-links">
+              <a class="text-link" href="https://comprafacilsarapui.vercel.app/links" target="_blank" rel="noopener noreferrer">Acessar projeto</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card project-card-reverse" aria-labelledby="joyce-title">
+          <div class="project-visual visual-joyce">
+            <div class="visual-caption"><span>ESPAÇO JOYCE CAMPOS</span><span>BELEZA E SERVIÇOS</span></div>
+            <img src="assets/espaco-joyce.webp" alt="Captura da página do Espaço Joyce Campos, com links para agendamento, agenda e catálogo" width="750" height="1140">
+          </div>
+          <div class="project-content">
+            <p class="project-type">Site de apresentação e serviços</p>
+            <h3 id="joyce-title">Espaço<br>Joyce Campos</h3>
+            <p class="project-summary">Um espaço digital para apresentar o salão, seus serviços e os caminhos para entrar em contato.</p>
+            <div class="project-facts">
+              <div><h4>Necessidade</h4><p>Organizar informações do salão em um lugar fácil de acessar para quem busca serviços e agendamento.</p></div>
+              <div><h4>O que foi verificado</h4><p>Página de links, catálogo de serviços e valores, agenda de disponibilidade, contato para agendamento e guia de cuidados em PDF.</p></div>
+              <div><h4>Tecnologias no código</h4><p>HTML, CSS e JavaScript. A agenda usa Supabase.</p></div>
+              <div><h4>Participação e aprendizado</h4><p>Desenvolvi a página institucional com apoio do Codex durante meu processo de aprendizagem.</p></div>
+            </div>
+            <div class="project-links">
+              <a class="text-link" href="https://espaco-joyce-campos.vercel.app/links/" target="_blank" rel="noopener noreferrer">Acessar projeto</a>
+            </div>
+          </div>
+        </article>
+        <p class="project-note">As imagens mostram interfaces dos próprios projetos. Funcionalidades e tecnologias foram conferidas nos sites e repositórios; a presença de uma tecnologia no código não indica domínio individual.</p>
       </div>
     </section>
 
@@ -100,58 +151,6 @@
           </article>
         </div>
         <p class="service-disclaimer">Os valores são estimativas iniciais para escopos simples. Funcionalidades, integrações, prazo e viabilidade precisam ser combinados antes de qualquer proposta. Os formatos acima não representam trabalhos já entregues.</p>
-      </div>
-    </section>
-
-    <section class="section projects" id="trabalhos" aria-labelledby="trabalhos-title">
-      <div class="container">
-        <div class="section-heading">
-          <div><p class="section-kicker">TRABALHOS REAIS</p><h2 id="trabalhos-title">O que já construí<span class="accent">.</span></h2></div>
-          <p>Trabalhos que mostram meu processo de aprendizagem e minha participação em necessidades reais.</p>
-        </div>
-
-        <article class="project-card" aria-labelledby="compra-title">
-          <div class="project-visual visual-compra">
-            <div class="visual-caption"><span>COMPRA FÁCIL</span><span>COMÉRCIO LOCAL</span></div>
-            <img src="assets/compra-facil.webp" alt="Captura da página de links do Compra Fácil Sarapuí, com opções para acessar o aplicativo e fazer pedidos" width="780" height="1140">
-          </div>
-          <div class="project-content">
-            <p class="project-type">Aplicativo e presença web</p>
-            <h3 id="compra-title">Compra Fácil<br>Sarapuí</h3>
-            <p class="project-summary">Uma proposta para aproximar consumidores e comércios locais em uma experiência de compra mais simples.</p>
-            <div class="project-facts">
-              <div><h4>Necessidade</h4><p>Reunir estabelecimentos e facilitar a comunicação de pedidos entre clientes e comércio local.</p></div>
-              <div><h4>O que foi verificado</h4><p>Lista de lojas, busca, catálogo de produtos, carrinho com itens de mais de uma loja e envio de pedidos pelo WhatsApp. A página pública também oferece acesso ao aplicativo.</p></div>
-              <div><h4>Tecnologias no código</h4><p>Flutter e Dart, com integração ao Supabase.</p></div>
-              <div><h4>Participação e aprendizado</h4><p>Participei da interface e da experiência de navegação, como descrito no meu currículo. O README registra o desenvolvimento ao lado de Gustavo Cuba. Usei o apoio do Codex durante meu aprendizado.</p></div>
-            </div>
-            <div class="project-links">
-              <a class="text-link" href="https://comprafacilsarapui.vercel.app/links" target="_blank" rel="noopener noreferrer">Acessar projeto</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card project-card-reverse" aria-labelledby="joyce-title">
-          <div class="project-visual visual-joyce">
-            <div class="visual-caption"><span>ESPAÇO JOYCE CAMPOS</span><span>BELEZA E SERVIÇOS</span></div>
-            <img src="assets/espaco-joyce.webp" alt="Captura da página do Espaço Joyce Campos, com links para agendamento, agenda e catálogo" width="750" height="1140">
-          </div>
-          <div class="project-content">
-            <p class="project-type">Site de apresentação e serviços</p>
-            <h3 id="joyce-title">Espaço<br>Joyce Campos</h3>
-            <p class="project-summary">Um espaço digital para apresentar o salão, seus serviços e os caminhos para entrar em contato.</p>
-            <div class="project-facts">
-              <div><h4>Necessidade</h4><p>Organizar informações do salão em um lugar fácil de acessar para quem busca serviços e agendamento.</p></div>
-              <div><h4>O que foi verificado</h4><p>Página de links, catálogo de serviços e valores, agenda de disponibilidade, contato para agendamento e guia de cuidados em PDF.</p></div>
-              <div><h4>Tecnologias no código</h4><p>HTML, CSS e JavaScript. A agenda usa Supabase.</p></div>
-              <div><h4>Participação e aprendizado</h4><p>Desenvolvi a página institucional, como descrito no meu currículo, com apoio do Codex durante meu processo de aprendizagem.</p></div>
-            </div>
-            <div class="project-links">
-              <a class="text-link" href="https://espaco-joyce-campos.vercel.app/links/" target="_blank" rel="noopener noreferrer">Acessar projeto</a>
-            </div>
-          </div>
-        </article>
-        <p class="project-note">As imagens mostram interfaces dos próprios projetos. Funcionalidades e tecnologias foram conferidas nos sites e repositórios; a presença de uma tecnologia no código não indica domínio individual.</p>
       </div>
     </section>
 

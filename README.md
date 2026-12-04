@@ -6,4 +6,4 @@ Para visualizar localmente, execute `python3 -m http.server 8000` nesta pasta e 
 
 Edite os textos, os links e os projetos em `index.html`; o visual em `styles.css`; e a navegação do carrossel em `script.js`. As imagens usadas pelo site estão em `assets/`.
 
-O PDF do currículo é aberto a partir da versão hospedada na Vercel; ele não faz parte deste repositório público.
+Os trabalhos realizados aparecem antes dos formatos de serviço e valores iniciais. O site não oferece currículo para download.
