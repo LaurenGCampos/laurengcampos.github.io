@@ -9,20 +9,17 @@ a{color:inherit}
 .skip-link{position:absolute;z-index:10;top:-80px;left:16px;padding:10px 16px;background:#d6f86c;color:#0b0b0f;font-weight:700;text-decoration:none}
 .skip-link:focus{top:12px}
 .page-shell{min-height:100svh;display:flex;flex-direction:column;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 29%,rgba(112,70,207,.24),transparent 32%),linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px),#0b0b0f;background-size:auto,68px 68px,68px 68px,auto}
-.topbar,.footer{width:min(100% - 48px,1100px);margin-inline:auto;display:flex;align-items:center;justify-content:space-between}
+.topbar,.footer{width:min(100% - 48px,1100px);margin-inline:auto;display:flex;align-items:center;justify-content:center}
 .topbar{min-height:76px;border-bottom:1px solid #34343e}
-.wordmark{font:800 27px/1 'Manrope',Arial,sans-serif;letter-spacing:-.09em}
-.wordmark span,.footer-mark{color:#b89aff}
 .topbar-label,.footer{font-size:11px;font-weight:800;letter-spacing:.16em;color:#b0aeba}
 .topbar-separator{color:#b89aff;margin-inline:7px}
-.content{width:min(100% - 36px,480px);margin:auto;padding:58px 0 76px;text-align:center}
-.monogram{width:86px;height:86px;margin:0 auto 27px;display:grid;place-items:center;border:1px solid #7662a1;border-radius:20px;background:linear-gradient(145deg,#302145,#15131d);box-shadow:0 18px 55px rgba(85,44,164,.3);font:800 31px/1 'Manrope',Arial,sans-serif;letter-spacing:-.1em}
-.monogram span{color:#b89aff}
+.content{width:min(100% - 36px,480px);margin:auto;padding:40px 0 76px;text-align:center}
+.logo-frame{width:min(100%,340px);height:180px;margin:0 auto 14px;overflow:hidden;display:grid;place-items:center}
+.logo-frame img{width:100%;height:auto;max-width:none;transform:scale(1.75);mix-blend-mode:screen}
 .eyebrow{margin:0 0 15px;color:#d6f86c;font-size:12px;font-weight:800;letter-spacing:.19em}
-h1{margin:0;color:#f3f1f7;font:400 clamp(4.75rem,14vw,6.5rem)/.9 'Anton',Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
+h1{margin:0 0 31px;color:#f3f1f7;font:400 clamp(2.4rem,8vw,3.9rem)/1 'Anton',Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em;white-space:nowrap}
 h1 em{color:#b89aff;font-style:normal}
 h1 em span{color:#d6f86c}
-.intro{max-width:360px;margin:22px auto 33px;color:#cbc8d3;font-size:17px;line-height:1.6}
 .link-list{display:grid;gap:13px;text-align:left}
 .link-card{min-height:84px;display:grid;grid-template-columns:54px 1fr 10px;align-items:center;gap:16px;padding:14px 21px;border:1px solid #46414f;border-radius:9px;background:#18171f;text-decoration:none;transition:background .2s,border-color .2s,transform .2s,box-shadow .2s}
 .link-card:hover{transform:translateY(-2px);border-color:#b89aff;background:#211b2c;box-shadow:0 12px 26px rgba(0,0,0,.2)}
@@ -38,6 +35,5 @@ h1 em span{color:#d6f86c}
 .link-end{width:7px;height:7px;border-radius:50%;background:#b89aff}
 .link-card-featured .link-end{background:#d6f86c}
 .footer{min-height:63px;border-top:1px solid #34343e}
-.footer-mark{font:800 17px/1 'Manrope',Arial,sans-serif;letter-spacing:-.09em}
-@media(max-width:520px){.topbar,.footer{width:calc(100% - 36px)}.topbar{min-height:66px}.topbar-label{font-size:10px}.content{padding:40px 0 60px}.monogram{width:74px;height:74px;margin-bottom:23px;font-size:27px}.intro{margin-top:20px}.link-card{min-height:80px;gap:13px;padding:12px 15px}.link-copy strong{font-size:16px}}
+@media(max-width:520px){.topbar,.footer{width:calc(100% - 36px)}.topbar{min-height:66px}.topbar-label{font-size:10px}.content{padding:30px 0 60px}.logo-frame{width:min(100%,300px);height:160px;margin-bottom:10px}.link-card{min-height:80px;gap:13px;padding:12px 15px}.link-copy strong{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.link-card{transition:none}}
