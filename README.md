@@ -2,7 +2,7 @@
 
 Site estático publicado no GitHub Pages em `https://laurengcampos.github.io/`.
 
-A página de links para usar na bio do Instagram fica em `https://laurengcampos.github.io/links/`. Seus destinos estão em `links/index.html`, o visual em `links/styles.css` e o currículo em `assets/LaurenCampos.pdf`.
+A página de links para usar na bio do Instagram fica em `https://laurengcampos.github.io/links/`. Seus destinos estão em `links/index.html`, o visual em `links/styles.css` e a visualização do currículo, com retorno aos links, em `links/curriculo/`. O PDF está em `assets/LaurenCampos.pdf`.
 
 Para visualizar localmente, execute `python3 -m http.server 8000` nesta pasta e abra `http://localhost:8000`.
 
