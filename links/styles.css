@@ -28,12 +28,12 @@ h1 em span{color:#d6f86c}
 .link-card-featured{border-color:#9f78ef;background:#372453}
 .link-card-featured:hover{background:#453064}
 .link-icon{width:50px;height:50px;display:grid;place-items:center;border:1px solid #696073;border-radius:8px;background:#26222e;color:#f3f1f7;font:800 16px/1 'Manrope',Arial,sans-serif;letter-spacing:-.08em}
+.link-icon svg{display:block;width:25px;height:25px}
 .link-card-featured .link-icon{border-color:#b89aff;background:#65419b}
 .link-icon-brand{overflow:hidden}
 .link-icon-social{font-size:22px;letter-spacing:-.1em}
 .link-icon-code{font:700 17px/1 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:-.1em;color:#d6f86c}
-.link-icon-email{font:800 23px/1 'Manrope',Arial,sans-serif;color:#d6f86c}
-.link-icon-whatsapp{font:700 24px/1 Arial,sans-serif;color:#d6f86c}
+.link-icon-email,.link-icon-whatsapp{color:#d6f86c}
 .link-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
 .link-copy strong{font:800 17px/1.25 'Manrope',Arial,sans-serif}
 .link-copy small{font-size:14px;line-height:1.4;color:#c4bfcd;overflow-wrap:anywhere}
