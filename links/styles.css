@@ -9,12 +9,12 @@ a{color:inherit}
 .skip-link{position:absolute;z-index:10;top:-80px;left:16px;padding:10px 16px;background:#d6f86c;color:#0b0b0f;font-weight:700;text-decoration:none}
 .skip-link:focus{top:12px}
 .page-shell{min-height:100svh;display:flex;flex-direction:column;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 29%,rgba(112,70,207,.24),transparent 32%),linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px),#0b0b0f;background-size:auto,68px 68px,68px 68px,auto}
-.topbar,.footer{width:min(100% - 48px,1100px);margin-inline:auto;display:flex;align-items:center;justify-content:center}
+.topbar{width:min(100% - 48px,1100px);margin-inline:auto;display:flex;align-items:center;justify-content:center}
 .topbar{min-height:76px;border-bottom:1px solid #34343e;justify-content:space-between}
 .logo{display:grid;place-items:center;overflow:hidden}
 .logo img,.link-icon-brand img{display:block;width:100%;height:auto;max-width:none;transform:scale(1.8)}
 .logo-header{width:62px;height:44px}
-.topbar-label,.footer{font-size:11px;font-weight:800;letter-spacing:.16em;color:#b0aeba}
+.topbar-label{font-size:11px;font-weight:800;letter-spacing:.16em;color:#b0aeba}
 .topbar-separator{color:#b89aff;margin-inline:7px}
 .content{width:min(100% - 36px,480px);margin:auto;padding:55px 0 76px;text-align:center}
 .logo-main{width:210px;height:115px;margin:0 auto 25px}
@@ -39,6 +39,5 @@ h1 em span{color:#d6f86c}
 .link-copy small{font-size:14px;line-height:1.4;color:#c4bfcd;overflow-wrap:anywhere}
 .link-end{width:7px;height:7px;border-radius:50%;background:#b89aff}
 .link-card-featured .link-end{background:#d6f86c}
-.footer{min-height:63px;border-top:1px solid #34343e}
-@media(max-width:520px){.topbar,.footer{width:calc(100% - 36px)}.topbar{min-height:66px}.topbar-label{font-size:10px}.content{padding:40px 0 60px}.logo-main{width:185px;height:100px}.link-card{min-height:80px;gap:13px;padding:12px 15px}.link-copy strong{font-size:16px}}
+@media(max-width:520px){.topbar{width:calc(100% - 36px)}.topbar{min-height:66px}.topbar-label{font-size:10px}.content{padding:40px 0 60px}.logo-main{width:185px;height:100px}.link-card{min-height:80px;gap:13px;padding:12px 15px}.link-copy strong{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.link-card{transition:none}}
