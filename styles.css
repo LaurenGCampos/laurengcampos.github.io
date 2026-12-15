@@ -186,6 +186,15 @@ body{padding-bottom:94px}
 .stack-note{color:var(--muted);font-size:16px;max-width:480px;line-height:1.75;margin:23px 0}
 .stack-tags{display:flex;flex-wrap:wrap;gap:9px}
 .stack-tags span{border:1px solid #595167;background:#1e1a28;color:#e8e1f5;padding:7px 11px;border-radius:4px;font-size:13px;font-weight:700}
+.skill-group{margin-top:23px}
+.skill-group h3{font-size:14px;line-height:1.5;margin:0 0 10px;color:var(--ink)}
+.skill-learning{margin:24px 0 0;color:var(--muted);font-size:14px}
+.tech-examples{padding:clamp(20px,3vw,32px)}
+.tech-examples article+article{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.tech-examples h3{margin:0 0 9px;font-size:18px;line-height:1.4}
+.tech-examples a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
+.tech-examples a:hover{color:var(--lime)}
+.tech-examples p{margin:0;color:var(--muted);font-size:15px;line-height:1.7}
 .code-panel{border:1px solid #4b4259;border-radius:9px;background:#111117;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.2)}
 .code-bar{height:42px;display:flex;align-items:center;gap:6px;padding:0 15px;border-bottom:1px solid #3b3545;background:#1b1921}
 .code-bar span{width:8px;height:8px;border-radius:50%;background:#746e7e}
